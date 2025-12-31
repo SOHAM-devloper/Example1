@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.7;
+    color: #333;
+    background-color: #ffffff;
+}
+
+/* HERO */
+header {
+    background: linear-gradient(135deg, #0d47a1, #1565c0);
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    font-size: 1.15rem;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    opacity: 0.95;
+}
+
+.whatsapp-btn {
+    display: inline-block;
+    background-color: #25d366;
+    color: white;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.whatsapp-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* MAIN */
+main {
+    padding: 60px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+section {
+    margin-bottom: 60px;
+}
+
+h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.8rem;
+    color: #0d47a1;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 1rem;
+    color: #444;
+}
+
+/* COURSES */
+#courses {
+    background-color: #f5f8ff;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+/* WHY US */
+#why-us ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+#why-us li {
+    margin-bottom: 12px;
+    padding-left: 22px;
+    position: relative;
+}
+
+#why-us li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #0d47a1;
+    font-weight: bold;
+}
+
+/* CONTACT */
+#contact {
+    background-color: #f9f9f9;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+#contact a {
+    color: #0d47a1;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+    background-color: #f1f1f1;
+    text-align: center;
+    padding: 18px;
+    font-size: 0.9rem;
+    color: #666;
+}
